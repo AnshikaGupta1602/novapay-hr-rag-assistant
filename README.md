@@ -121,6 +121,8 @@ print(result)
 
 ## 6. Execution Output & Screenshot
 
+![Execution Output Screenshot](execution_output.png)
+
 ```text
 ========================================================================
 NovaPay Global HR, Compensation & Benefits Policy Assistant
@@ -151,5 +153,3 @@ Answer : [not found]
 Sources: []
 ------------------------------------------------------------------------
 ```
-
-> **Note:** Add a screenshot of your terminal execution here (e.g., `![Execution Screenshot](screenshot.png)`) before your final GitHub push.
